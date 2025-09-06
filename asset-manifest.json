@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/SM-Shop/static/css/main.2ff12bad.css",
+    "main.js": "/SM-Shop/static/js/main.c8c7ea7c.js",
+    "index.html": "/SM-Shop/index.html",
+    "main.2ff12bad.css.map": "/SM-Shop/static/css/main.2ff12bad.css.map",
+    "main.c8c7ea7c.js.map": "/SM-Shop/static/js/main.c8c7ea7c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2ff12bad.css",
+    "static/js/main.c8c7ea7c.js"
+  ]
+}
