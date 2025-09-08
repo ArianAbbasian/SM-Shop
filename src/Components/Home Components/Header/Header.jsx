@@ -10,8 +10,9 @@ import {
   FaSignOutAlt,
 } from "react-icons/fa";
 import { IoCartOutline, IoSunnyOutline } from "react-icons/io5";
-import { CiUser, CiSearch } from "react-icons/ci";
-import { useDarkMode } from "../../Hooks/useDarkMode";
+import { CiSearch } from "react-icons/ci";
+import { MdOutlineManageAccounts } from "react-icons/md";
+import { useDarkMode } from "../../../Hooks/useDarkMode";
 import NavBar from "../NavBar/NavBar";
 
 export default function Header() {
@@ -49,17 +50,19 @@ export default function Header() {
               )}
             </button>
 
-            {/* User Account */}
+            {/* Admin Pannel */}
             <div className="relative">
-              <button
-                onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
-                className="flex items-center justify-center py-2 px-4 border border-gray-300 dark:border-gray-600 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-300 dark:text-white"
-              >
-                <div className="flex items-center gap-x-1">
-                  <CiUser className="w-5 h-5" />
-                  <p className="text-sm">User Account</p>
-                </div>
-              </button>
+              <Link to="/panel">
+                <button
+                  onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
+                  className="flex items-center justify-center py-2 px-4 border border-gray-300 dark:border-gray-600 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-300 dark:text-white"
+                >
+                  <div className="flex items-center gap-x-1">
+                    <MdOutlineManageAccounts className="w-5 h-5" />
+                    <p className="text-sm">Admin Panel</p>
+                  </div>
+                </button>
+              </Link>
 
               {isUserMenuOpen && (
                 <div className="absolute top-full left-0 mt-2 w-52 p-2 bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-lg shadow-lg z-50">
@@ -151,6 +154,13 @@ export default function Header() {
               <FaRegMoon className="w-5 h-5 text-gray-700 dark:text-gray-300" />
             )}
           </button>
+
+          {/* Admin Panel Button for Mobile & Tablet */}
+          <Link to="/panel">
+            <button className="flex items-center justify-center p-2 border border-gray-300 dark:border-gray-600 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-all duration-300 dark:text-white">
+              <MdOutlineManageAccounts className="w-5 h-5" />
+            </button>
+          </Link>
         </div>
 
         <Link to="/" className="font-bold text-xl md:text-2xl dark:text-white">
@@ -230,6 +240,17 @@ export default function Header() {
                 <FaCog className="w-4 h-4" />
                 User Information
               </Link>
+
+              {/* Admin Panel Link in Mobile Menu */}
+              <Link
+                to="/panel"
+                className="flex items-center gap-x-2 py-2 px-3 rounded-lg hover:bg-blue-100 dark:hover:bg-blue-900 transition-colors dark:text-white"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                <MdOutlineManageAccounts className="w-4 h-4" />
+                Admin Panel
+              </Link>
+
               <button className="flex items-center gap-x-2 py-2 px-3 rounded-lg hover:bg-red-100 dark:hover:bg-red-900 transition-colors w-full text-left dark:text-white">
                 <FaSignOutAlt className="w-4 h-4" />
                 Log Out

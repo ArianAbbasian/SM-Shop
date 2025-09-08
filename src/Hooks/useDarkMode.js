@@ -7,14 +7,12 @@ export const useDarkMode = () => {
   const isDark = useSelector((state) => state.darkMode.isDark);
 
   useEffect(() => {
-    // اعمال تغییرات به DOM
     if (isDark) {
       document.documentElement.classList.add("dark");
     } else {
       document.documentElement.classList.remove("dark");
     }
 
-    // ذخیره در localStorage
     localStorage.setItem("darkMode", JSON.stringify(isDark));
   }, [isDark]);
 

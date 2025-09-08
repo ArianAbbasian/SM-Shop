@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { CiLocationOn } from "react-icons/ci";
 import { FaChevronDown } from "react-icons/fa";
-import { useDarkMode } from "../../Hooks/useDarkMode";
+import { useDarkMode } from "../../../Hooks/useDarkMode";
 
 export default function NavBar({ isMobile = false }) {
   const { isDark } = useDarkMode();
@@ -76,7 +76,7 @@ export default function NavBar({ isMobile = false }) {
                   className={`block px-3 py-2 rounded-md ${
                     isDark
                       ? "text-gray-200 hover:bg-blue-600 hover:text-white"
-                      : "text-gray-800 hover:bg-blue-600 hover:text-white" // تغییر این خط
+                      : "text-white hover:bg-blue-600"
                   } transition-colors duration-300`}
                 >
                   {item}
@@ -122,7 +122,7 @@ export default function NavBar({ isMobile = false }) {
               More{" "}
               <FaChevronDown
                 className={`w-3 h-3 transition-transform duration-300 ${
-                  activeSubmenu === "more" ? "rotate-180" : "" // تغییر این خط
+                  activeSubmenu === "more" ? "rotate-180" : "" 
                 }`}
               />
             </button>
@@ -147,7 +147,7 @@ export default function NavBar({ isMobile = false }) {
                   className={`block px-3 py-2 rounded-md ${
                     isDark
                       ? "text-gray-200 hover:bg-blue-600 hover:text-white"
-                      : "text-gray-800 hover:bg-blue-600 hover:text-white" // تغییر این خط
+                      : "text-white hover:bg-blue-600"
                   } transition-colors duration-300`}
                 >
                   {item}

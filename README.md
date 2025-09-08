@@ -1,70 +1,264 @@
-# Getting Started with Create React App
+# 🛍️ SM-Shop - Admin Panel & E-commerce Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+یک پروژه کامل مدیریت محصولات و فروشگاه آنلاین با قابلیت‌های پیشرفته
 
-## Available Scripts
+![React](https://img.shields.io/badge/React-19.1.1-blue)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4.17-38B2AC)
+![Redux](https://img.shields.io/badge/Redux-Toolkit-2.5.0-764ABC)
+![React Router](https://img.shields.io/badge/React_Router-6.30.1-CA4245)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## ✨ ویژگی‌های اصلی
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 🎯 مدیریت محصولات (CRUD)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- ✅ افزودن محصول جدید با فرم اعتبارسنجی
+- ✅ ویرایش محصولات موجود
+- ✅ حذف محصول با تأییدیه
+- ✅ جستجوی پیشرفته محصولات
+- ✅ نمایش بلادرنگ تغییرات (Sync بین تب‌ها)
 
-### `npm test`
+### 🎨 طراحی و UX
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- 🌙 **تم تاریک/روشن** هوشمند
+- 📱 **کاملاً ریسپانسیو** برای همه دستگاه‌ها
+- 🎪 **انیمیشن‌های نرم** و تجربه کاربری روان
+- 🔔 **سیستم نوتیفیکیشن (Toast)** برای تعامل بهتر
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🔧 فناوری‌های استفاده شده
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+| Technology    | Version | Usage                |
+| ------------- | ------- | -------------------- |
+| React         | 19.1.1  | Framework اصلی       |
+| React Router  | 6.30.1  | Routing و Navigation |
+| Redux Toolkit | 2.5.0   | State Management     |
+| React Redux   | 9.2.0   | اتصال React و Redux  |
+| TailwindCSS   | 3.4.17  | Styling و UI         |
+| React Icons   | 5.4.0   | آیکون‌های زیبا       |
+| Fontsource    | latest  | فونت Poppins         |
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🚀 نحوه راه‌اندازی
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### پیش‌نیازها
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Node.js 18 یا بالاتر
+- npm یا yarn
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### نصب و اجرا
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+# کلون کردن پروژه
+git clone [repository-url]
+cd sm-shop
 
-## Learn More
+# نصب dependencies
+npm install
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# اجرای پروژه در حالت توسعه
+npm run dev
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+# ساخت برای production
+npm run build
+```
+````
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 📁 ساختار پروژه
 
-### Analyzing the Bundle Size
+```
+src/
+├── Components/
+│   ├── Admin/
+│   │   ├── Modal.jsx
+│   │   ├── ProductForm.jsx
+│   │   ├── ProductsTable.jsx
+│   │   ├── DeleteConfirmation.jsx
+│   │   └── AdminHeader.jsx
+│   ├── Home/
+│   │   ├── Header/
+│   │   ├── Products/
+│   │   ├── Categories/
+│   │   └── Footer/
+│   └── Common/
+│       └── Toast.jsx
+│       └── Button.jsx
+├── Contexts/
+│   └── ProductContext.jsx
+├── Hooks/
+│   ├── useDarkMode.js
+│   ├── useModal.js
+│   ├── useToast.js
+│   └── useLocalStorageProducts.js
+├── Pages/
+│   ├── Home/
+│   │   └── Home.jsx
+│   └── Panel/
+│       └── Panel.jsx
+├── Store/
+│   ├── index.js
+│   └── slices/
+│       └── darkModeSlice.js
+└── Routes/
+    └── index.js
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 🎮 نحوه استفاده
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### 📋 مدیریت محصولات در Admin Panel
 
-### Advanced Configuration
+1. **افزودن محصول جدید**:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+   - کلیک روی "Add Product"
+   - پر کردن فرم با اطلاعات محصول
+   - اعتبارسنجی خودکار فیلدها
+   - ذخیره و نمایش بلادرنگ
 
-### Deployment
+2. **ویرایش محصول**:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+   - کلیک روی آیکون edit در جدول محصولات
+   - ویرایش اطلاعات در modal
+   - ذخیره تغییرات
 
-### `npm run build` fails to minify
+3. **حذف محصول**:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+   - کلیک روی آیکون delete
+   - تأیید عمل حذف
+   - حذف از لیست
+
+### 🔍 جستجو و فیلتر
+
+- جستجوی real-time در بین محصولات
+- فیلتر بر اساس دسته‌بندی
+- مرتب‌سازی بر اساس قیمت و محبوبیت
+
+### 🌙 مدیریت تم
+
+- تغییر خودکار بر اساس سیستم کاربر
+- ذخیره preference در localStorage
+- قابلیت تغییر دستی
+
+---
+
+## 🛠️ هوک‌های سفارشی
+
+### useProductContext
+
+مدیریت global state محصولات با قابلیت sync خودکار با localStorage
+
+```jsx
+const { products, loading, error, setProducts } = useProductContext();
+```
+
+### useDarkMode
+
+مدیریت حالت تاریک/روشن با پشتیبانی از localStorage و Redux
+
+```jsx
+const { isDark, toggleDarkMode } = useDarkMode();
+```
+
+### useModal
+
+مدیریت state modal‌ها به صورت reusable
+
+```jsx
+const modal = useModal();
+// modal.isOpen, modal.openModal(), modal.closeModal()
+```
+
+### useToast
+
+سیستم اطلاع‌رسانی برای عملیات موفق/خطا
+
+```jsx
+const { addToast } = useToast();
+addToast("Operation successful!", "success");
+```
+
+---
+
+## 🔄 قابلیت‌های فنی
+
+### Real-time Sync
+
+- تغییرات بلادرنگ بین تب‌های مختلف مرورگر
+- auto-sync با localStorage
+- event listeners برای تغییرات
+
+### State Management
+
+- Redux Toolkit برای مدیریت تم (Dark Mode)
+- React Context برای محصولات
+- Local state برای کامپوننت‌ها
+
+### Performance Optimization
+
+- Lazy loading کامپوننت‌ها
+- Memoization برای جلوگیری از رندرهای غیرضروری
+- Efficient event listeners
+
+---
+
+## 🎨 طراحی و UI
+
+### Color Palette
+
+```css
+/* Primary */
+--color-blue: #3b82f6;
+--color-gray: #6b7280;
+--color-red: #ef4444;
+
+/* Dark Mode */
+--color-dark-bg: #1f2937;
+--color-dark-text: #f9fafb;
+```
+
+### Typography
+
+- Font: Poppins
+- Sizes: Responsive scale
+- Weights: 400, 500, 700
+
+---
+
+## 📱 Responsive Breakpoints
+
+| Device  | Breakpoint   | Layout            |
+| ------- | ------------ | ----------------- |
+| Mobile  | < 640px      | Vertical stack    |
+| Tablet  | 640px-1023px | Hybrid layout     |
+| Desktop | 1024px+      | Horizontal layout |
+
+---
+
+## 🤝 مشارکت در پروژه
+
+1. Fork کردن پروژه
+2. ایجاد branch جدید (`git checkout -b feature/amazing-feature`)
+3. Commit تغییرات (`git commit -m 'Add amazing feature'`)
+4. Push به branch (`git push origin feature/amazing-feature`)
+5. ایجاد Pull Request
+
+---
+
+## 👥 توسعه دهنده
+
+- **Arian Abbasian** - توسعه‌دهنده اصلی 👨‍💻
+
+---
+
+
+
+**⭐ اگر این پروژه رو دوست داشتید، حتما star بدید!**
+
+```
+

@@ -1,20 +1,8 @@
-import "./App.css";
-import { useState, useEffect } from "react";
 import routes from "./Routes";
 import { useRoutes } from "react-router-dom";
 
 function App() {
   let router = useRoutes(routes);
-  const [products, setProducts] = useState([]);
-
-  const getProducts = () => {
-    fetch("https://fakestoreapi.com/products")
-      .then((res) => res.json())
-      .then((data) => setProducts(data));
-  };
-  useEffect(() => {
-    getProducts();
-  }, []);
 
   return (
     <>
