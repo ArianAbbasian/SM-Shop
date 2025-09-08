@@ -1,7 +1,7 @@
 import React from "react";
 import { FaTh } from "react-icons/fa";
 import { useDarkMode } from "../../../Hooks/useDarkMode";
-import MainBtn from "../Buttons/MainBtn";
+import MainBtn from "../../Common/Buttons/MainBtn";
 
 const PopularCategories = () => {
   const { isDark } = useDarkMode();
