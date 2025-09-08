@@ -1,15 +1,13 @@
 # 🛍️ SM-Shop - Admin Panel & E-commerce Project
 
-## 👥 توسعه دهنده
 
-- **Arian Abbasian** - توسعه‌دهنده 👨‍💻
+
+## - **Arian Abbasian** - توسعه‌دهنده 👨‍💻
 
 یک پروژه کامل مدیریت محصولات و فروشگاه آنلاین با قابلیت‌های پیشرفته
 
 ![HomePage](public/Images/ScreenShots/HomePage.jpeg)
 ![HomePage2](public/Images/ScreenShots/Dark-homePage.jpeg)
-![Mobile](public/Images/ScreenShots/Mobile.jpeg)
-![Mobile2](public/Images/ScreenShots/Dark-Mobile.jpeg)
 ![Admin-panel](public/Images/ScreenShots/Admin-panel.jpeg)
 ![Admin-panel2](public/Images/ScreenShots/Dark-Admin-Panel.jpeg)
 
@@ -279,3 +277,6 @@ addToast("Operation successful!", "success");
 
 ```
 ````
+
+![Mobile](public/Images/ScreenShots/Mobile.jpeg)
+![Mobile2](public/Images/ScreenShots/Dark-Mobile.jpeg)
